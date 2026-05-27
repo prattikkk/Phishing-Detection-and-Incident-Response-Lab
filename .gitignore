@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+reports/
+.vscode/
+CEAS_08.csv/
+Webpages_Classification_test_data.csv/
+data/external_combined.csv
+*.log

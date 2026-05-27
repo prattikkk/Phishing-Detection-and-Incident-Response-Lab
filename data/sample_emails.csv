@@ -1,0 +1,16 @@
+id,sender,subject,body,urls,has_attachment,label
+1001,hr@contoso.com,Weekly HR update,"Please review the updated leave policy in the portal.",https://contoso.com/hr-policy,False,safe
+1002,security@micr0soft-support.com,URGENT: Password Expiring Today!!!,"Your mailbox will be disabled unless you verify now. Login to keep access.",http://bit.ly/3x2k9;http://account-verify-security.com/login,False,phishing
+1003,news@github.com,GitHub Changelog,"Read latest product updates and platform improvements.",https://github.blog/changelog,False,safe
+1004,alerts@paypa1-verification.com,Action Required: Verify your PayPal account,"We noticed unusual activity. Confirm your account immediately to avoid suspension.",http://paypal-secure-check.ru/verify,False,phishing
+1005,billing@contoso.com,Invoice INV-4821,"Attached is your monthly invoice PDF.",https://contoso.com/invoices,True,safe
+1006,it-helpdesk@company-support-mail.com,Security Alert: unusual sign-in,"We detected suspicious sign in. Verify your Microsoft account credentials here.",http://tinyurl.com/mfa-reset,False,phishing
+1007,ceo.office@company.com,Need wire transfer now,"I am in a confidential meeting. Send transfer immediately and do not call.",,False,phishing
+1008,no-reply@bank.com,Your monthly statement is ready,"Your statement is available in online banking.",https://bank.com/login,False,safe
+1009,service@amaz0n-login-check.com,Order problem - update payment now,"Your order is on hold. Update payment details to prevent cancellation.",http://amzn-verify-payment.cc/login,False,phishing
+1010,training@contoso.com,Cyber awareness workshop,"Reminder: phishing simulation workshop this Friday.",https://contoso.com/training,False,safe
+1011,admissions@university.edu,Application deadline reminder,"Final reminder for your application submission.",https://university.edu/apply,False,safe
+1012,mail@secure-docs-share.com,Document shared with you,"Open secure document using attached HTML file and sign in.",http://docs-secure-access.xyz/open,True,phishing
+1013,updates@slack.com,Slack digest,"Your workspace digest is ready.",https://slack.com/account,False,safe
+1014,support@dropbox-files.net,Shared folder access,"You have a new shared folder. Authenticate to preview files.",http://bit.ly/folder-preview,False,phishing
+1015,no-reply@gov.in,Tax filing receipt,"Your receipt has been processed successfully.",https://gov.in/tax/receipt,False,safe
